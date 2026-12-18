@@ -63,9 +63,9 @@
 <br>
 
 
-### 2. LLM 보완 규칙 (아이디어 적합도 판단형)
+### 2. LLM 보완 규칙
 
-DB에 없는 사용자 아이디어는 LLM이 시장 데이터와 일부 항목을 추정하며, 추정값은 DB 실측값과 구분해서 사용한다.
+> DB에 없는 사용자 아이디어는 LLM이 시장 데이터와 일부 항목을 추정하며, 추정값은 DB 실측값과 구분해서 사용한다.
 
 - 역량 전이 가능성이 0점으로 나오면 LLM이 전이 가능한 역량을 서술로 추출하고 그 개수로 채점
 - 입력 자료에 없는 세부 항목은 LLM이 값을 추정해 채움
@@ -103,7 +103,6 @@ DB에 없는 사용자 아이디어는 LLM이 시장 데이터와 일부 항목�
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 
 
