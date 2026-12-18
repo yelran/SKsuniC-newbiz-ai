@@ -22,12 +22,12 @@
 ---
 ## 주요 기능
 
-- **역량 기반 추천형:** 신사업 DB 50건을 자동 채점해 Top-3 추천, DB 외 LLM 후보 2건 추가 제안
-- **아이디어 적합도 판단형:** 사용자가 입력한 아이디어의 요구 역량을 LLM으로 추출해 100점 만점으로 평가
-- LLM 추천 후보를 재입력 없이 적합도 판단형으로 연동
-- 8개 항목 점수·산출 근거·점수 분포 시각화
-- 부족 역량 갭 분석 및 Build / Buy / Partner / Hire 보완 로드맵 제공
-- pdf 리포트 제공
+- **역량 기반 추천** — 신사업 DB 50건을 자동 채점해 Top-3 추천, DB 외 LLM 후보 2건 추가 제안
+- **아이디어 적합도 판단** — 사용자가 입력한 아이디어의 요구 역량을 LLM으로 추출해 100점 만점으로 평가
+- **추천 후보 연동** — LLM 추천 후보를 재입력 없이 아이디어 적합도 판단으로 연동
+- **점수 시각화** — 8개 항목 점수, 산출 근거, 점수 분포 시각화
+- **보완 로드맵** — 부족 역량 갭 분석 및 Build / Buy / Partner / Hire 보완 로드맵 제공
+- **PDF 리포트** — 분석 결과를 PDF 리포트로 제공
 
 <br>
 
@@ -104,5 +104,11 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
+<br>
+
+---
+
+## 부록
+[SKsuniC_신사업 진단 AI.pdf](https://github.com/user-attachments/files/36567551/SKsuniC_.AI.pdf)
 
 
